@@ -6,7 +6,7 @@ Personal Claude Code and Codex plugin marketplace by Amer Hassounah.
 
 | Plugin | Version | Description |
 |--------|---------|-------------|
-| **[corner-office](#corner-office)** | 1.34.0 | Persistent dev manager (Rix) with 3-pipeline system, continuous learning, code review agents, architecture review panel, autonomous implementation teams, SQL database tools, composable workflow formulas, and channel server with permission relay |
+| **[corner-office](#corner-office)** | 1.35.0 | Persistent dev manager (Rix) with 3-pipeline system, continuous learning, code review agents, architecture review panel, autonomous implementation teams, SQL database tools, composable workflow formulas, and channel server with permission relay |
 
 ## Installation
 

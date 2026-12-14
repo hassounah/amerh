@@ -1,7 +1,7 @@
 ---
 name: task-plan
 description: Create a detailed task implementation plan based on a TRD, it should use the task-planner agent, if no TRD is provided guide the user through
-allowed-tools: ["AskUserQuestion", "Agent", "Read", "Glob", "Write", "TaskCreate", "TaskUpdate", "TaskList"]
+allowed-tools: ["AskUserQuestion", "Agent", "Read", "Glob", "Write", "Edit", "TaskCreate", "TaskUpdate", "TaskList"]
 argument-hint: "[path/to/trd.md or path/to/feature-dir/trd.md, or leave blank to find existing TRDs]"
 ---
 

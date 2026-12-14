@@ -1,7 +1,7 @@
 ---
 name: implement
 description: Launch an implementation team that autonomously implements a plan through a 2-gate quality pipeline. Default (2 devs, cross-review) or --full-team (2 devs + 2 reviewer-testers).
-allowed-tools: ["AskUserQuestion", "Agent", "Read", "Write", "Glob", "Grep", "Bash", "SendMessage", "TaskCreate", "TaskUpdate", "TaskList", "TaskGet"]
+allowed-tools: ["AskUserQuestion", "Agent", "Read", "Write", "Edit", "Glob", "Grep", "Bash", "SendMessage", "TaskCreate", "TaskUpdate", "TaskList", "TaskGet"]
 argument-hint: "[--full-team] [path/to/plan-file.md]"
 ---
 
