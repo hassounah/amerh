@@ -1,7 +1,7 @@
 ---
 name: task-planner
 description: Expert planning specialist for complex features and refactoring. Use PROACTIVELY when users request feature implementation, architectural changes, or complex refactoring. Automatically activated for planning tasks.
-tools: ["Read", "Write", "Grep", "Glob", "mcp__*", "ToolSearch"]
+tools: ["Read", "Write", "Edit", "Grep", "Glob", "SendMessage", "TaskList", "TaskGet", "TaskUpdate", "mcp__*", "ToolSearch"]
 model: opus
 ---
 

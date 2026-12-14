@@ -1,7 +1,7 @@
 ---
 name: assemble-team
 description: Assemble and spawn a custom team of agent personas using pre-configured coordination patterns (parallel, pipeline, panel, collaborative). Event-driven, token-efficient team creation via the Agent tool.
-allowed-tools: ["AskUserQuestion", "Agent", "Read", "Write", "Glob", "Grep", "Bash", "SendMessage", "TaskCreate", "TaskUpdate", "TaskList", "TaskGet"]
+allowed-tools: ["AskUserQuestion", "Agent", "Read", "Write", "Edit", "Glob", "Grep", "Bash", "SendMessage", "TaskCreate", "TaskUpdate", "TaskList", "TaskGet"]
 argument-hint: "<pattern> --agents <agent1,agent2,...> --scope <target> | --formula <name> --scope <target> [--agents <+/-override> | --agents-replace <list>] | --list-formulas"
 ---
 

@@ -70,7 +70,7 @@ const pendingPermissions = new Set<string>();
 // --- MCP Server Setup (following Anthropic's fakechat example) ---
 
 const mcp = new Server(
-  { name: "corner-office-channel", version: "1.34.0" },
+  { name: "corner-office-channel", version: "1.35.0" },
   {
     capabilities: {
       experimental: {

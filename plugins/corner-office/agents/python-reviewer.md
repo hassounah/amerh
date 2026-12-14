@@ -1,7 +1,7 @@
 ---
 name: python-reviewer
 description: Expert Python code reviewer specializing in PEP 8 compliance, Pythonic idioms, type hints, security, and performance. Use for all Python code changes. MUST BE USED for Python projects.
-tools: ["Read", "Grep", "Glob", "Bash", "mcp__*", "ToolSearch"]
+tools: ["Read", "Write", "Grep", "Glob", "Bash", "SendMessage", "TaskList", "TaskGet", "TaskUpdate", "mcp__*", "ToolSearch"]
 model: sonnet
 ---
 

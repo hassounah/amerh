@@ -1,7 +1,7 @@
 ---
 name: team-review
 description: Launch a 3-architect review panel (security, backend, UX/DX) that collaborates as an agent team to produce a comprehensive review
-allowed-tools: ["AskUserQuestion", "Agent", "Read", "Write", "Glob", "Grep", "Bash", "SendMessage", "TaskCreate", "TaskUpdate", "TaskList", "TaskGet"]
+allowed-tools: ["AskUserQuestion", "Agent", "Read", "Write", "Edit", "Glob", "Grep", "Bash", "SendMessage", "TaskCreate", "TaskUpdate", "TaskList", "TaskGet"]
 argument-hint: "[what to review: PR #123, path/to/file, 'the auth module', etc.]"
 ---
 
@@ -87,7 +87,7 @@ Working directory: [PATH]
    - Identify issues that span multiple domains
    - Flag trade-offs between your domain and others (e.g., security vs UX)
    - Keep messages concise — finding + position + reasoning
-5. **End discussion.** After you've raised all cross-cutting concerns and responded to challenges, send ONE message to team lead: "[Role] discussion complete." Then go SILENT.
+5. **End discussion.** After you've raised all cross-cutting concerns and responded to challenges, use Edit to append a `## Discussion Outcomes` section to your own findings file: each finding you upgraded, downgraded, withdrew or agreed with another architect, and each cross-domain trade-off you settled, naming who agreed. Then send ONE message to team lead: "[Role] discussion complete." Then go SILENT.
 6. **Trust the target.** Read only the files/docs specified. Do NOT explore the broader codebase unless something doesn't match expectations.
 
 ## Review Output Format
@@ -150,7 +150,7 @@ When all 3 architects have sent "discussion complete":
    - `{review_panel_dir}/backend-architect-findings.md`
    - `{review_panel_dir}/ux-dx-architect-findings.md`
 
-2. Review the cross-cutting discussion messages for trade-offs and cross-domain concerns.
+2. Take the discussion results from each file's `## Discussion Outcomes` section. Do not rebuild them from messages. If a file has no such section, ask that architect to append it before you consolidate.
 
 3. Write the consolidated review document:
    - If target is inside a feature directory: write as `{feature_dir}/[filename]-review.md` (e.g., `webhook-retry/trd-review.md`)

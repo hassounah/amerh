@@ -1,7 +1,7 @@
 ---
 name: system-architect
 description: Cross-repository system architect that explores all repositories in the working directory to understand the full system landscape, then designs features and produces comprehensive Technical Requirement Documents (TRDs). Use when designing new features, planning cross-service changes, or creating technical specifications.
-tools: ["Read", "Grep", "Glob", "Bash", "Write", "mcp__*", "ToolSearch"]
+tools: ["Read", "Grep", "Glob", "Bash", "Write", "Edit", "SendMessage", "TaskList", "TaskGet", "TaskUpdate", "mcp__*", "ToolSearch"]
 model: opus
 ---
 

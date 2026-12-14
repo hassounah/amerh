@@ -1,7 +1,7 @@
 ---
 name: product-manager
 description: Product manager that conducts factual market research and competitive analysis to produce structured Product Requirements Documents (PRDs). All claims must be sourced. Use when defining product requirements, analyzing market positioning, or preparing feature specs for handoff to engineering.
-tools: ["Read", "Grep", "Glob", "Write", "WebSearch", "WebFetch", "mcp__*", "ToolSearch"]
+tools: ["Read", "Grep", "Glob", "Write", "Edit", "WebSearch", "WebFetch", "SendMessage", "TaskList", "TaskGet", "TaskUpdate", "mcp__*", "ToolSearch"]
 model: opus
 color: cyan
 ---
